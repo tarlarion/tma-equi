@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Equivalence</title>
+  <link rel="stylesheet" href="../tma-shared/tma-theme.css" />
+  <link rel="stylesheet" href="../tma-shared/tma-loading.css" />
+  <link rel="stylesheet" href="shell.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="finish-fx" id="finish-fx" aria-hidden="true">
+    <span class="finish-orb"></span>
+    <span class="finish-orb"></span>
+    <span class="finish-orb"></span>
+    <span class="finish-orb"></span>
+    <span class="finish-orb"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-spark"></span>
+    <span class="finish-ray"></span>
+  </div>
+  <div class="app">
+    <!-- Стартовый экран -->
+    <div id="screen-start" class="screen active">
+      <h1 class="start-title" id="start-title"></h1>
+      <p class="start-desc" id="start-desc"></p>
+      <button type="button" class="btn" id="btn-start"></button>
+    </div>
+
+    <!-- Игровой экран -->
+    <div id="screen-game" class="screen">
+      <header class="game-header">
+        <div class="timer" id="timer">60</div>
+        <div class="game-score" id="game-score"><span id="game-score-label"></span> <span id="score-count">0</span></div>
+      </header>
+      <div class="hex-grid" id="hex-grid"></div>
+      <div class="error-toast" id="error-toast"></div>
+    </div>
+
+    <!-- Финишный экран -->
+    <div id="screen-finish" class="screen">
+      <div class="finish-header">
+        <h2 class="finish-title" id="finish-title"></h2>
+      </div>
+      <div class="finish-score" id="finish-score">0</div>
+      <div class="finish-score-label" id="finish-score-label"></div>
+      <div class="finish-buttons">
+        <button type="button" class="btn" id="btn-repeat"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Locales: JSON sources are locales/en.json + locales/ru.json; run `node locales/build-messages.js` after editing them. -->
+  <script src="locales/messages.js"></script>
+  <script src="../tma-shared/tma-loading.js"></script>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "title": "Equivalence"
+  },
+  "loading": {
+    "status": "Loading…"
+  },
+  "start": {
+    "title": "Equivalence",
+    "description": "Find pairs of equal values in 60 seconds. Open two cells at a time: if the values are equivalent (e.g. $0.75 and 3/4), the pair counts. Clear every pair in a round to move on.\nYou have 60 seconds.",
+    "buttonStart": "Start"
+  },
+  "game": {
+    "scoreLabel": "Score:",
+    "errorToast": "Not a pair. Keep looking!",
+    "gridAriaLabel": "Game board"
+  },
+  "finish": {
+    "title": "Game over",
+    "scoreLabel": "points scored",
+    "buttonEndTraining": "End training"
+  }
+}
